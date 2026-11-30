@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 04:42",
+ "updated": "2026-11-30 16:41",
  "sources": {
   "fantaiying": {
    "ok": true,
@@ -9,11 +9,9 @@
    "urls": 0
   },
   "feimao": {
-   "ok": true,
-   "url": "http://肥猫.net/tv",
-   "sites": 41,
-   "lives": 1,
-   "urls": 0
+   "ok": false,
+   "error": "http://肥猫.net/tv: HTTPError: HTTP Error 522: Connection Timeout with Origin Server",
+   "cached": true
   },
   "wangerxiao": {
    "ok": true,
