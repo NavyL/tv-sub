@@ -46,7 +46,7 @@ jsDelivr 的 `cdn.jsdelivr.net` 不通时可换成 `fastly.jsdelivr.net` 或 `gc
 ## 二、源可用性状态
 
 <!-- STATUS_START -->
-> 🔄 最近变化：2026-12-04 16:03（北京时间） · 本次成功 **9/9** 个源
+> 🔄 最近变化：2026-12-05 05:00（北京时间） · 本次成功 **8/9** 个源
 
 | id | 配置源 | 状态 | 站点 | 直播 | 本次使用的地址 |
 | --- | --- | --- | --- | --- | --- |
@@ -57,7 +57,7 @@ jsDelivr 的 `cdn.jsdelivr.net` 不通时可换成 `fastly.jsdelivr.net` 或 `gc
 | xiaoma | 小马 | ✅ 正常 | 62 | 10 | `https://szyyds.cn/tv/x.json` |
 | 4k | 4K小盒子 | ✅ 正常 | 53 | 2 | `http://xhztv.top/4k.json` |
 | xiaohezi | 小盒子 | ✅ 正常 | 54 | 1 | `http://xhztv.top/xhz` |
-| shiguang | 拾光多仓 | ✅ 正常 | 54 个子源 | 0 | `http://xmbjm.fh4u.org/dc.txt` |
+| shiguang | 拾光多仓 | 📦 缓存 | | | 本次未抓到，沿用上次成功的文件 |
 | tinghao | 挺好分享多仓 | ✅ 正常 | 32 个子源 | 0 | `http://ztha.top/TVBox/GYCK.json` |
 <!-- STATUS_END -->
 

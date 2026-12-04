@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 16:03",
+ "updated": "2026-12-05 05:00",
  "sources": {
   "fantaiying": {
    "ok": true,
@@ -51,11 +51,9 @@
    "urls": 0
   },
   "shiguang": {
-   "ok": true,
-   "url": "http://xmbjm.fh4u.org/dc.txt",
-   "sites": 0,
-   "lives": 0,
-   "urls": 54
+   "ok": false,
+   "error": "http://xmbjm.fh4u.org/dc.txt: HTTPError: HTTP Error 502: Bad Gateway",
+   "cached": true
   },
   "tinghao": {
    "ok": true,
