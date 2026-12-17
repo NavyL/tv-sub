@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17 21:26",
+ "updated": "2026-12-18 06:15",
  "sources": {
   "fantaiying": {
    "ok": true,
    "url": "http://www.饭太硬.cc/tv",
-   "sites": 50,
+   "sites": 49,
    "lives": 5,
    "urls": 0
   },
@@ -66,12 +66,14 @@
   }
  },
  "curated": {
-  "sites": 31,
+  "sites": 30,
   "warnings": [
    "fantaiying: no unique site matches '豆豆片单'",
    "fantaiying: no unique site matches '茉莉多线'",
+   "fantaiying: no unique site matches '八八看球'",
    "order/影视: no site named '豆豆 · 片单'",
-   "order/影视: no site named '茉莉'"
+   "order/影视: no site named '茉莉'",
+   "order/其他: no site named '八八 · 看球'"
   ]
  }
 }
