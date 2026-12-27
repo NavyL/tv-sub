@@ -211,17 +211,6 @@
    "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
-   "key": "xiaohezi_360",
-   "name": "360",
-   "type": 3,
-   "api": "csp_SP33",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "jar": "http://xhztv.top/xhz/Yoursmile.jar;md5;69DADB9A99A618EA9E2F4E2B92968E41"
-  },
-  {
    "key": "xiaoma_量子",
    "name": "量子",
    "type": 1,
@@ -369,16 +358,6 @@
    "quickSearch": 1,
    "changeable": 0,
    "ext": "https://www.xb6v.com/"
-  },
-  {
-   "key": "xiaohezi_csp_Dm84",
-   "name": "巴士 · 动漫",
-   "type": 3,
-   "api": "csp_Dm84",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "jar": "http://xhztv.top/xhz/Yoursmile.jar;md5;69DADB9A99A618EA9E2F4E2B92968E41"
   },
   {
    "key": "MDrive",

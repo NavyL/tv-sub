@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 14:00",
+ "updated": "2026-12-27 21:37",
  "sources": {
   "fantaiying": {
    "ok": true,
@@ -46,7 +46,7 @@
   "xiaohezi": {
    "ok": true,
    "url": "http://xhztv.top/xhz",
-   "sites": 54,
+   "sites": 123,
    "lives": 1,
    "urls": 0
   },
@@ -66,13 +66,17 @@
   }
  },
  "curated": {
-  "sites": 30,
+  "sites": 28,
   "warnings": [
    "fantaiying: no unique site matches '豆豆片单'",
    "fantaiying: no unique site matches '茉莉多线'",
    "fantaiying: no unique site matches '八八看球'",
+   "xiaohezi: no unique site matches '360'",
+   "xiaohezi: no unique site matches '动漫巴士'",
    "order/影视: no site named '豆豆 · 片单'",
    "order/影视: no site named '茉莉'",
+   "order/影视: no site named '360'",
+   "order/其他: no site named '巴士 · 动漫'",
    "order/其他: no site named '八八 · 看球'"
   ]
  }

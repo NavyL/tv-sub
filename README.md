@@ -46,7 +46,7 @@ jsDelivr 的 `cdn.jsdelivr.net` 不通时可换成 `fastly.jsdelivr.net` 或 `gc
 ## 二、源可用性状态
 
 <!-- STATUS_START -->
-> 🔄 最近变化：2026-12-24 07:13（北京时间） · 本次成功 **9/9** 个源
+> 🔄 最近变化：2026-12-27 21:37（北京时间） · 本次成功 **9/9** 个源
 
 | id | 配置源 | 状态 | 站点 | 直播 | 本次使用的地址 |
 | --- | --- | --- | --- | --- | --- |
@@ -56,7 +56,7 @@ jsDelivr 的 `cdn.jsdelivr.net` 不通时可换成 `fastly.jsdelivr.net` 或 `gc
 | laoliubei | 老刘备 | ✅ 正常 | 234 | 3 | `https://raw.liucn.cc/box/m.json` |
 | xiaoma | 小马 | ✅ 正常 | 62 | 10 | `https://szyyds.cn/tv/x.json` |
 | 4k | 4K小盒子 | ✅ 正常 | 53 | 2 | `http://xhztv.top/4k.json` |
-| xiaohezi | 小盒子 | ✅ 正常 | 54 | 1 | `http://xhztv.top/xhz` |
+| xiaohezi | 小盒子 | ✅ 正常 | 123 | 1 | `http://xhztv.top/xhz` |
 | shiguang | 拾光多仓 | ✅ 正常 | 54 个子源 | 0 | `http://xmbjm.fh4u.org/dc.txt` |
 | tinghao | 挺好分享多仓 | ✅ 正常 | 32 个子源 | 0 | `http://ztha.top/TVBox/GYCK.json` |
 <!-- STATUS_END -->
@@ -66,14 +66,14 @@ jsDelivr 的 `cdn.jsdelivr.net` 不通时可换成 `fastly.jsdelivr.net` 或 `gc
 ## 三、精选单仓
 
 <!-- CURATED_START -->
-`best.json` 当前 **30** 个站点、**6** 个直播源，按类型分块：
+`best.json` 当前 **28** 个站点、**6** 个直播源，按类型分块：
 
 | 分块 | 数量 | 站点 |
 | --- | --- | --- |
-| 影视 | 16 | 玩偶哥哥 · 4K，奶酪，瓜子，伊影，独播，糯米，热播，咕噜，伯伯，文采，干饭，再来，厂长，火火，360，量子 |
+| 影视 | 15 | 玩偶哥哥 · 4K，奶酪，瓜子，伊影，独播，糯米，热播，咕噜，伯伯，文采，干饭，再来，厂长，火火，量子 |
 | 外剧 | 2 | 韩剧，韩圈 |
 | 网盘 | 8 | 花卷 · 4K，观影 · 4K，聚剧 · 四盘，盘她 · 夸父，易搜 · 四盘，盘搜 · 四盘，盘他 · 嘟嘟，新6V · 磁力 |
-| 其他 | 1 | 巴士 · 动漫 |
+| 其他 | 0 |  |
 | 工具 | 3 | 我的云盘 · 配置，王二小网盘登录，手机 · 推送 |
 
 配方里有需要处理的条目：
@@ -81,8 +81,12 @@ jsDelivr 的 `cdn.jsdelivr.net` 不通时可换成 `fastly.jsdelivr.net` 或 `gc
 - fantaiying: no unique site matches '豆豆片单'
 - fantaiying: no unique site matches '茉莉多线'
 - fantaiying: no unique site matches '八八看球'
+- xiaohezi: no unique site matches '360'
+- xiaohezi: no unique site matches '动漫巴士'
 - order/影视: no site named '豆豆 · 片单'
 - order/影视: no site named '茉莉'
+- order/影视: no site named '360'
+- order/其他: no site named '巴士 · 动漫'
 - order/其他: no site named '八八 · 看球'
 <!-- CURATED_END -->
 
